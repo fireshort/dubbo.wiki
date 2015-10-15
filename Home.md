@@ -1,7 +1,4 @@
 Welcome to the dubbo!
 
-Dubbo Document & Reference Site: 
-
-English Version: [http://alibaba.github.io/dubbo-doc-static/Home.htm]
-
-Chinese Version: [http://alibaba.github.io/dubbo-doc-static/Home-zh.htm]
+## 参考文档
+1. [阿里巴巴(B2B)的服务框架探索|http://www.infoq.com/cn/presentations/qx-alibaba-service-framework]
